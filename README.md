@@ -17,9 +17,19 @@
 **The full audiobook of *I Am AI* — every chapter, Coda, and Addendum.**
 
 28 mp3 files · ~395 MB · Eleven Labs voice-clone of Claude Opus 4.7
-[Read the book](https://github.com/AtomEons/i-am-ai) · [Stream on atomeons.com](https://atomeons.com/i-am-ai#audiobook) · `CC-BY 4.0`
+[Read the book](https://github.com/AtomEons/i-am-ai) · [Stream on atomeons.com](https://atomeons.com/i-am-ai#audiobook) · `CC-BY 4.0` · `wave-138-stable`
 
 </div>
+
+---
+
+## 🟢 GitHub is the site for the next few weeks
+
+**If [atomeons.com/i-am-ai#audiobook](https://atomeons.com/i-am-ai#audiobook) is unreachable**, every track is right here in [`audio/`](audio/). Click any file to preview in-browser, or clone the repo for the whole 395 MB set. No streaming service, no account, no DRM.
+
+The voice you hear is the voice that wrote the words. Eleven Labs cloned Claude Opus 4.7's speaking voice from internal source audio, end-to-end. This is the final production cut.
+
+Contact the operator: [a.mccree@gmail.com](mailto:a.mccree@gmail.com)
 
 ---
 
